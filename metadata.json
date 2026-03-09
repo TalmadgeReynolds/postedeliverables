@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Video Analyst",
+  "description": "A comprehensive video analysis dashboard that uses Gemini to extract on-screen elements, technical cues, and events, visualized on an interactive searchable timeline.",
+  "requestFramePermissions": []
+}
